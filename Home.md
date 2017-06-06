@@ -1,4 +1,6 @@
-[VİDEO](https://youtu.be/yOFu7n7IbI8)Araç Malzemeleri;
+[VİDEO](https://youtu.be/yOFu7n7IbI8)
+
+Araç Malzemeleri;
 ***
 
 *2 tane DC Motor
