@@ -1,16 +1,4 @@
-Araç Malzemeleri;
-***
-
-*2 tane DC Motor
-***
-
-*2 tane lego Tekerlek 
-***
-
-*1 tane sarhoş tekerlek
-***
-
-*Arduino Uno veya MEGA
+[VİDEO](https://youtu.be/yOFu7n7IbI8)
 ***
 
 *Arduino Motor Sürücü(Projede ArduMoto Kullanılmıştır.)
